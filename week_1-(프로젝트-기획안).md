@@ -28,6 +28,8 @@
     3-4. 개발 도구 및 배포: Flutter, Codemagic 등(미정)
 
 
-![프로젝트 3](https://github.com/user-attachments/assets/a48a5799-8457-478c-98df-cf1c3c0ac680)
+![졸업프로젝트(240910)_아이디어(리사이클고 최종)](https://github.com/user-attachments/assets/6a0a476b-6a89-43e6-b29a-239d5193db25)
+
+
 
 
