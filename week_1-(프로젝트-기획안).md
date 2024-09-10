@@ -15,7 +15,7 @@
     2-1. 프로젝트 주제: GPS 위치 추적 카드/분실방지카드
     2-2. 어플명(예시): 백홈 카드(backhome 카드)
     2-3. 개발 배경: 지갑이나 핸드폰 등 개인 소지품 분실 방지를 위한 목적
-    2-4. 개발 도구 및 배포: Flutter, BLE 통신, 위치 추적 보드(ESP32) Codemagic 등(미정)
+    2-4. 개발 도구 및 배포: Flutter, BLE 통신, gps 수신 모듈, Codemagic 등(미정)
 
 
 ![프로젝트 2](https://github.com/user-attachments/assets/be924f04-9e28-4e9a-9438-2d993236c6ea)
