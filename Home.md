@@ -1,4 +1,4 @@
-Welcome to the 2024-2-project wiki!
+Welcome to the project_2024-2 wiki!
 
 # 2024-2 졸업 프로젝트
 
