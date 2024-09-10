@@ -8,7 +8,7 @@
     1-4. 개발 도구 및 배포: Flutter, Codemagic 등(미정)
 
 
-![프로젝트 1](https://github.com/user-attachments/assets/a8fadd15-9ddf-4c75-a73d-90580ea56209)
+![졸업프로젝트(240910)_아이디어(비트 플래너 최종)](https://github.com/user-attachments/assets/358e08a7-0531-4669-a1be-f9c2f6c2dc2b)
 
 
 ## 2. 프로젝트 2
@@ -19,6 +19,7 @@
 
 
 ![프로젝트 2](https://github.com/user-attachments/assets/be924f04-9e28-4e9a-9438-2d993236c6ea)
+
 
 ## 3. 프로젝트 3
     3-1. 프로젝트 주제: 분리수거/분리배출 방법 어플
