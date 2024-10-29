@@ -21,15 +21,19 @@
 <img src="https://github.com/user-attachments/assets/0b5aec2e-adf8-4de3-bed8-890526a8708c" width="200" height="450"/>
 <img src="https://github.com/user-attachments/assets/ed41f22b-57f9-48f7-8175-3fa93b9f0452" width="200" height="450"/>
 <img src="https://github.com/user-attachments/assets/16cd97fc-afcf-4b78-9dc3-d9fbea8826de" width="200" height="450"/>
-<img src="https://github.com/user-attachments/assets/2f28471b-17a5-487d-a0cb-a7a0caac01f3" width="200" height="450"/>
+<img src="https://github.com/user-attachments/assets/3b1f3e93-a6b2-464f-a879-1c66b52b7510" width="200" height="450"/>
 
 <img src="https://github.com/user-attachments/assets/4a2452fb-73e6-451b-b972-a609a0cc12c4" width="200" height="450"/>
 
 ## 수정 및 추가 계획
 
 * 구글 연동 로그인 기능
-* 메인 화면 및 하단 탭 보안
 * 커뮤니티 기능 보안(검색 기능, 메인 홈 이동 기능, 게시글에 사진 추가 기능)
 * 챗복 기능 보안(Google Dialogflow에 답변 등록 및 연결)
+
+## 진행상황
+
+<img src="https://github.com/user-attachments/assets/f78267b6-a932-4554-8564-83f7ec7332fb" width="750" height="400"/>
+
 
 
