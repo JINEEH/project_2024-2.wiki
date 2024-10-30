@@ -17,11 +17,11 @@
 * 커뮤니티 기능 구현(게시판 선택, 게시글 및 댓글 작성, 게시글 수정 및 삭제)
 * 챗봇 메인 화면
 
-<img src="https://github.com/user-attachments/assets/dba2a0a0-335d-4ff4-9b5e-7d45a3bb525a" width="200" height="450"/>
-<img src="https://github.com/user-attachments/assets/0b5aec2e-adf8-4de3-bed8-890526a8708c" width="200" height="450"/>
-<img src="https://github.com/user-attachments/assets/ed41f22b-57f9-48f7-8175-3fa93b9f0452" width="200" height="450"/>
-<img src="https://github.com/user-attachments/assets/16cd97fc-afcf-4b78-9dc3-d9fbea8826de" width="200" height="450"/>
-<img src="https://github.com/user-attachments/assets/3b1f3e93-a6b2-464f-a879-1c66b52b7510" width="200" height="450"/>
+<img src="https://github.com/user-attachments/assets/dba2a0a0-335d-4ff4-9b5e-7d45a3bb525a" width="190" height="450"/>
+<img src="https://github.com/user-attachments/assets/0b5aec2e-adf8-4de3-bed8-890526a8708c" width="190" height="450"/>
+<img src="https://github.com/user-attachments/assets/ed41f22b-57f9-48f7-8175-3fa93b9f0452" width="190" height="450"/>
+<img src="https://github.com/user-attachments/assets/16cd97fc-afcf-4b78-9dc3-d9fbea8826de" width="190" height="450"/>
+<img src="https://github.com/user-attachments/assets/3b1f3e93-a6b2-464f-a879-1c66b52b7510" width="190" height="450"/>
 
 <img src="https://github.com/user-attachments/assets/4a2452fb-73e6-451b-b972-a609a0cc12c4" width="200" height="450"/>
 
