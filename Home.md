@@ -9,5 +9,5 @@ Welcome to the project_2024-2 wiki!
 * [6주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week_6-(6%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
 
 ## 9~16주차
-* [10주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week_10-(10%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
-* [11주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week_11-(11%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
+* [10주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__10-(10%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
+* [11주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__11-(11%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
