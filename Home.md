@@ -12,3 +12,4 @@ Welcome to the project_2024-2 wiki!
 * [10주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__10-(10%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
 * [11주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__11-(11%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
 * [12주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__12-(12%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
+* [13주차 프로젝트 회의록](https://github.com/JINEEH/project_2024-2/wiki/week__13-(13%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D))
